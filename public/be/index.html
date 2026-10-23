@@ -290,6 +290,108 @@ img{max-width:100%}
 @keyframes balup{to{transform:translate(30px,-130vh) rotate(8deg)}}
 @media (max-width:720px){.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}.hgame{height:320px}}
 @media (prefers-reduced-motion:reduce){.amb,.bal,.pop{display:none}}
+
+/* ===== v3: blush-white love theme + bigger view ===== */
+:root{--ink:#5a1730;--rose:#e0607e;--rose-2:#f49ab0;--blush-bg:#fff5f7;--pink:#e56b8a;--gold:#d48a9c;--gold-2:#c2577a;--cream:#5a1730;color-scheme:light}
+html,body{background:var(--blush-bg);color:var(--ink);font-size:16px}
+.desk{background:var(--blush-bg);color:var(--ink)}
+.velvet{background:
+  radial-gradient(ellipse 70% 55% at 50% 35%,rgba(255,214,226,.9),transparent 70%),
+  radial-gradient(circle at 8% 10%,rgba(255,190,210,.55),transparent 35%),
+  radial-gradient(circle at 92% 85%,rgba(255,200,215,.6),transparent 40%),
+  linear-gradient(160deg,#fffafb,#ffeef3 55%,#ffe3ec)!important;animation:none}
+.velvet::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(240,120,150,.18),transparent 60%);animation:breathe2 7s ease-in-out infinite alternate}
+@keyframes breathe2{to{opacity:.4}}
+.lamp,.flowers{opacity:.9}
+.amb .hr{color:rgba(229,107,138,.45)}.amb .gd{color:rgba(240,170,190,.8)}
+.topbar{border-color:rgba(224,96,126,.35)}
+.tabs{background:rgba(255,255,255,.75);border-color:rgba(224,96,126,.45);box-shadow:0 8px 24px rgba(224,96,126,.18);backdrop-filter:blur(8px)}
+.tab{color:var(--ink);border-right-color:rgba(224,96,126,.25)}
+.tab .lk{color:var(--rose)}
+.tab.done{background:linear-gradient(180deg,#ffd9e3,#f8bfd0);box-shadow:none}
+.tab.active{background:linear-gradient(180deg,#e9708e,#cf4d70);color:#fff}
+.tab:not(:disabled):not(.active):hover{background:rgba(244,154,176,.2)}
+.count,.dates{color:var(--ink)}.dates{border-color:rgba(224,96,126,.4)}
+.dates b{color:var(--rose)}
+.music{color:var(--rose);border-color:rgba(224,96,126,.4)}
+.switch{background:#f3d3dc;border-color:rgba(224,96,126,.3)}.switch span{background:#fff}.switch.on{background:var(--rose)}
+.ch-head h1,.main h1{color:var(--ink);font-size:clamp(32px,4.6vw,52px)}
+.ch-head h1 i{background:linear-gradient(90deg,#e0607e,#f7a6bb,#c2577a,#e0607e);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{color:var(--rose);font-size:13px}
+.lede{color:#7a3a52;font-size:18px;font-weight:400}
+.polaroid,.front,.answer,.dial,.letter,.sheet-box,.bubble,.reason.on{background:linear-gradient(170deg,#fff,#fff1f5)!important;box-shadow:0 18px 40px rgba(194,87,122,.2),0 2px 6px rgba(194,87,122,.12)!important}
+.bubble.alt{background:linear-gradient(170deg,#ffd6e1,#fbc1d1)!important}
+.back{background:radial-gradient(circle at 40% 30%,#ffc6d5,#f08aa6);border-color:#fff}
+.seal{color:#fff;border-color:#fff}
+.status{color:var(--ink)}.status i{color:var(--rose)}
+.hint{background:#ffd3df;color:var(--ink)}
+.ghost{background:rgba(255,255,255,.7);color:var(--ink);border-color:var(--rose-2)}
+.ghost svg{color:var(--rose)}.ghost:hover{background:#ffe4eb}
+.gold-btn{background:linear-gradient(180deg,#f48aa6,#d9466d);color:#fff;box-shadow:0 10px 26px rgba(217,70,109,.35);transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.gold-btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 14px 34px rgba(217,70,109,.45)}
+.gold-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-100%);animation:sheen 3s ease-in-out infinite}
+@keyframes sheen{60%,100%{transform:translateX(100%)}}
+.tile{background:#fff;color:var(--ink);border-color:var(--rose-2);box-shadow:0 6px 14px rgba(194,87,122,.15)}
+.tile.on{background:#f48aa6;color:#fff}
+.pad,.qopt,.reason{background:rgba(255,255,255,.8);color:var(--ink);border-color:var(--rose-2)}
+.pad svg{color:var(--rose)}.pad.lit{background:#f48aa6;color:#fff;box-shadow:0 0 40px rgba(244,138,166,.8)}.pad.lit svg{color:#fff}
+.qopt b{color:var(--rose);border-color:var(--rose)}
+.qopt:hover{background:#ffe4eb}.qopt.ok{background:#f48aa6;color:#fff}
+.reason{color:var(--rose)}
+.hgame{background:radial-gradient(circle at 50% 110%,rgba(244,138,166,.35),rgba(255,255,255,.7));border-color:var(--rose-2)}
+.fh{color:#e0476e}
+.bar{background:rgba(224,96,126,.15)}
+.sboard{border-color:#fff;background:#ffe9ef;box-shadow:0 20px 40px rgba(194,87,122,.25)}
+.stile{box-shadow:inset 0 0 0 2px rgba(255,255,255,.9)}
+.voice-card{background:rgba(255,255,255,.8);border-color:var(--rose-2)}
+.phone{background:#fff;border-color:var(--rose-2);box-shadow:0 30px 60px rgba(194,87,122,.3)}
+.lightbox{background:rgba(255,240,245,.94)}
+.lb-nav,.lb-close{background:#fff;color:var(--ink);border-color:var(--rose-2)}
+.sheet{background:rgba(255,230,238,.8)}
+.made{color:rgba(90,23,48,.55)}
+.stamp{color:var(--rose);border-color:var(--rose-2);text-shadow:0 0 24px rgba(244,138,166,.5)}
+.qdots i{border-color:var(--rose)}.qdots i.on{background:var(--rose)}
+.rh{color:var(--rose)}
+.media-fail,.media-fail a,.music-fail a{color:var(--ink)}
+.cake-body{box-shadow:0 20px 40px rgba(194,87,122,.3)}
+.hf{color:#e0476e}
+.spark{color:var(--rose-2)}
+/* zoom for readability */
+@media (min-width:721px){.main{zoom:1.12}.side{zoom:1.05}}
+.main.enter{animation:rise2 .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise2{from{opacity:0;transform:translateY(24px) scale(.97);filter:blur(6px)}}
+/* petals */
+.petal{position:absolute;top:-30px;width:14px;height:18px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#ffc2d1,#f27a9a);opacity:.75;animation:petal linear infinite}
+@keyframes petal{to{transform:translate(120px,112vh) rotate(540deg)}}
+/* intro */
+.intro{position:fixed;inset:0;z-index:90;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 40%,#fff,#ffe1ea 70%,#ffcfdc);transition:opacity 1s,visibility 1s;cursor:pointer;padding:24px}
+.intro.gone{opacity:0;visibility:hidden}
+.intro .big{font-size:110px;color:#e0476e;animation:beat 1.4s ease-in-out infinite;filter:drop-shadow(0 10px 30px rgba(224,71,110,.5));line-height:1}
+.intro h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,64px);margin:18px 0 8px;color:var(--ink)}
+.intro p{font-family:var(--serif);font-style:italic;font-size:20px;color:#a34763;min-height:30px;margin:0}
+.intro small{display:block;margin-top:30px;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:#c2577a;animation:twinkle 2s infinite}
+/* scratch */
+.scratch{position:relative;width:min(420px,88vw);aspect-ratio:4/3;border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(194,87,122,.3);background:linear-gradient(160deg,#fff,#ffe6ee);display:grid;place-items:center;padding:28px;text-align:center;font-family:var(--serif);font-size:22px;line-height:1.5;color:var(--ink)}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .8s}
+.scratch.done canvas{opacity:0;pointer-events:none}
+/* balloons */
+.bfield{position:relative;width:100%;max-width:640px;height:340px;border-radius:24px;background:linear-gradient(180deg,#fff,#ffeaf0);border:1px solid var(--rose-2);overflow:hidden}
+.bln{position:absolute;width:62px;height:78px;border:0;border-radius:50% 50% 46% 46%;color:#fff;font-family:var(--serif);font-size:28px;cursor:pointer;animation:bob2 3s ease-in-out infinite;box-shadow:inset -8px -10px 0 rgba(0,0,0,.08),inset 6px 6px 0 rgba(255,255,255,.35)}
+.bln::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:46px;background:rgba(194,87,122,.4)}
+.bln.popped{animation:burstb .35s ease-out forwards}
+.bln.no{animation:shake .4s}
+@keyframes bob2{50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes burstb{to{transform:scale(1.8);opacity:0}}
+.spell{display:flex;gap:10px}.spell b{width:46px;height:54px;border-radius:10px;border:2px dashed var(--rose-2);display:grid;place-items:center;font-family:var(--serif);font-size:28px;color:var(--rose);background:#fff}
+.spell b.on{border-style:solid;background:#f48aa6;color:#fff;animation:stamp .5s both}
+/* cups */
+.cups{position:relative;width:min(480px,92vw);height:220px}
+.cup{position:absolute;bottom:20px;width:30%;height:150px;border:0;padding:0;background:none;cursor:pointer;transition:left .38s ease-in-out}
+.cup .shell{position:absolute;inset:0;border-radius:40% 40% 10% 10%/30% 30% 10% 10%;background:linear-gradient(180deg,#f7a2b8,#d9466d);box-shadow:0 14px 26px rgba(194,87,122,.35),inset 0 10px 0 rgba(255,255,255,.3);transition:transform .45s cubic-bezier(.3,1.4,.5,1);z-index:2}
+.cup .shell::after{content:"♡";position:absolute;top:36%;left:0;right:0;text-align:center;color:#fff;font-size:30px}
+.cup .hh{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:56px;color:#e0476e;z-index:1}
+.cups.reveal .shell{transform:translateY(-90px)}
+.cups.reveal .cup.pick .shell{transform:translateY(-100px) rotate(-8deg)}
 </style>
 
 <div class="desk" id="desk">
@@ -397,7 +499,7 @@ img{max-width:100%}
   var GALLERY = [P.rooftop, P.yellowDance, P.pinkMirror, P.yellowFeather, P.purpleArch, P.yellowRose, P.eyes, P.whiteMirror,
     P.yellowSit, P.sunglasses, P.ovalMirror, P.yellowSitFeather, P.purpleNight, P.whiteBlouse, P.yellowChin, P.kiss].concat(site);
   var MEMORY = [P.yellowDance, P.yellowFeather, P.yellowRose, P.yellowSit, P.yellowSitFeather, P.yellowChin];
-  var CHAPTERS = [{ id: "edit", label: "Edit" }, { id: "gallery", label: "Gallery" }, { id: "msgs", label: "Msgs" }, { id: "letter", label: "Letter" }, { id: "voice", label: "Voice Note" }, { id: "quiz", label: "Quiz" }, { id: "hearts", label: "Hearts" }, { id: "slide", label: "Jigsaw" }];
+  var CHAPTERS = [{ id: "edit", label: "Edit" }, { id: "gallery", label: "Gallery" }, { id: "msgs", label: "Msgs" }, { id: "letter", label: "Letter" }, { id: "voice", label: "Voice Note" }, { id: "quiz", label: "Quiz" }, { id: "hearts", label: "Hearts" }, { id: "slide", label: "Jigsaw" }, { id: "scratch", label: "Scratch" }, { id: "balloons", label: "Balloons" }, { id: "cups", label: "Find Dil" }];
   var FLIRTS = [
     { words: ["tum", "meri", "favourite", "notification", "ho"], hint: "Phone pe sabse pyaari cheez kaun?" },
     { words: ["smile", "karo", "Priji", "duniya", "ruk", "jaayegi"], hint: "Jab tum muskurati ho, toh…" },
@@ -762,6 +864,87 @@ img{max-width:100%}
     });
   })();
 
+
+  /* ---------- v3: more puzzles ---------- */
+  var sc = { done: false }, bl = { word: "PRIJI", got: 0, popped: [], note: "" }, cp = { pos: [0, 1, 2], wins: 0, need: 3, phase: "idle", pick: -1, note: "Shuffle dabao, dil kahan chhupa hai — dhyan se dekho" };
+  function scratchHTML() {
+    if (open_("scratch")) return '<section class="chapter reward">' + heading("revealed", "dil ki <i>chhupi baat</i>") + '<div class="scratch done"><div>Tum meri sabse khoobsurat duaa ho, Priji.<br>Har subah tumhara naam lekar shuru hoti hai ♡</div></div><p class="lede">Kuch baatein scratch karke nahi, mehsoos karke milti hain — jaise tum.</p>' + replayBtn("Phir se scratch karo") + "</section>";
+    return '<section class="chapter">' + heading("chapter nine · scratch card", "ungli se <i>ghiso</i>, raaz khulega") + '<p class="lede">Pink card ke neeche Omm ne kuch likha hai. Scratch karo!</p><div class="scratch" id="scr"><div>Tum meri sabse khoobsurat duaa ho, Priji.<br>Har subah tumhara naam lekar shuru hoti hai ♡</div><canvas id="scv"></canvas></div>' + foot2('<i>aadha card saaf karo</i>', "") + "</section>";
+  }
+  function startScratch() {
+    var cv = $("#scv"); if (!cv) return;
+    var r = cv.getBoundingClientRect(), W = cv.width = Math.round(cv.offsetWidth), H = cv.height = Math.round(cv.offsetHeight), x = cv.getContext("2d");
+    var gr = x.createLinearGradient(0, 0, W, H); gr.addColorStop(0, "#f7a2b8"); gr.addColorStop(1, "#e05a80");
+    x.fillStyle = gr; x.fillRect(0, 0, W, H);
+    x.fillStyle = "rgba(255,255,255,.9)"; x.font = "italic 26px 'Bodoni Moda',serif"; x.textAlign = "center";
+    x.fillText("scratch me ♡", W / 2, H / 2);
+    for (var i = 0; i < 40; i++) { x.fillText("♥", (i * 53) % W, (i * 97) % H); }
+    x.globalCompositeOperation = "destination-out";
+    var down = false, n = 0;
+    function pt(e) { var b = cv.getBoundingClientRect(); return [(e.clientX - b.left) * W / b.width, (e.clientY - b.top) * H / b.height]; }
+    function draw(e) { if (!down || sc.done) return; var p = pt(e); x.beginPath(); x.arc(p[0], p[1], 26, 0, 7); x.fill(); if (++n % 12 === 0) check(); }
+    function check() {
+      var d = x.getImageData(0, 0, W, H).data, c = 0; for (var i = 3; i < d.length; i += 64) if (d[i] === 0) c++;
+      if (c / (d.length / 64) > 0.5) { sc.done = true; $("#scr").classList.add("done"); setTimeout(function () { solve("scratch"); burst(); }, 900); }
+    }
+    cv.addEventListener("pointerdown", function (e) { down = true; cv.setPointerCapture(e.pointerId); draw(e); });
+    cv.addEventListener("pointermove", draw);
+    cv.addEventListener("pointerup", function () { down = false; check(); });
+  }
+  var BL_COLS = ["#f48aa6", "#e05a80", "#f7b3c5", "#d9466d", "#fbb1a8", "#c2577a"];
+  var BL_LET = ["P", "R", "I", "J", "I", "O", "M", "L", "V", "E"];
+  var BL_POS = shuffle([[6, 18], [22, 50], [38, 12], [54, 46], [70, 16], [84, 52], [12, 62], [46, 66], [62, 72], [80, 8]]);
+  function balloonsHTML() {
+    if (open_("balloons")) return '<section class="chapter reward">' + heading("popped with love", "<i>P · R · I · J · I</i>") + '<div class="stamp">PRIJI ♥</div><p class="lede">Duniya ka sabse pyaara naam — har gubbare mein, har saans mein.</p>' + replayBtn("Phir se phodo") + "</section>";
+    var sp = bl.word.split("").map(function (l, i) { return '<b class="' + (i < bl.got ? "on" : "") + '">' + (i < bl.got ? l : "") + "</b>"; }).join("");
+    var bs = BL_LET.map(function (l, i) { if (bl.popped.indexOf(i) > -1) return ""; var p = BL_POS[i]; return '<button type="button" class="bln" data-act="bln" data-i="' + i + '" style="left:' + p[0] + "%;top:" + p[1] + "%;background:" + BL_COLS[i % 6] + ";animation-delay:-" + (i * 0.37) + 's">' + l + "</button>"; }).join("");
+    return '<section class="chapter">' + heading("chapter ten · balloons", "gubbare phodo, <i>naam</i> banao") + '<p class="lede">Sahi order mein balloons phodo — ek naam banega jo Omm ko sabse pyaara hai.</p><div class="spell">' + sp + '</div><div class="bfield">' + bs + "</div>" + footer(bl.note || ("Letters " + bl.got + " / " + bl.word.length), ["Naam 5 letters ka hai", "Shuru hota hai P se…", "Answer: PRIJI"]) + "</section>";
+  }
+  function blTap(i, el) {
+    var need = bl.word.charAt(bl.got);
+    if (BL_LET[i] === need) {
+      el.classList.add("popped"); bl.got++; bl.note = bl.got === bl.word.length ? "Haan! Mera wala naam ♡" : "";
+      setTimeout(function () { bl.popped.push(i); if (bl.got === bl.word.length) { render(); setTimeout(function () { solve("balloons"); burst(); }, 500); } else render(); }, 330);
+    } else { el.classList.remove("no"); void el.offsetWidth; el.classList.add("no"); bl.note = "Woh nahi, jaan — '" + need + "' dhundo"; var s = $("#status"); if (s) s.textContent = bl.note; }
+  }
+  function blReset() { bl.got = 0; bl.popped = []; bl.note = ""; BL_POS = shuffle(BL_POS); }
+  function cupsHTML() {
+    if (open_("cups")) return '<section class="chapter reward">' + heading("found it", "mera dil <i>hamesha</i> tumhe mil jaata hai") + '<div class="stamp">' + cp.need + ' / ' + cp.need + ' ♥</div><p class="lede">Kitna bhi chhupa lo, tum har baar mera dil dhoondh leti ho. Kyunki woh tumhare paas hi rehta hai.</p>' + replayBtn("Phir se khelo") + "</section>";
+    var cups = [0, 1, 2].map(function (c) { return '<button type="button" class="cup' + (cp.pick === c ? " pick" : "") + '" data-act="cup" data-i="' + c + '" style="left:' + (cp.pos[c] * 35) + '%" aria-label="Cup"><span class="shell"></span>' + (c === 0 ? '<span class="hh">♥</span>' : "") + "</button>"; }).join("");
+    return '<section class="chapter">' + heading("chapter eleven · find my heart", "dil <i>kahan</i> chhupa hai?") + '<p class="lede">Ek cup ke neeche Omm ka dil hai. Shuffle ke baad sahi cup chuno — 3 baar jeeto.</p><div class="qdots">' + [0, 1, 2].map(function (i) { return '<i class="' + (i < cp.wins ? "on" : "") + '"></i>'; }).join("") + '</div><div class="cups' + (cp.phase === "idle" || cp.phase === "shown" ? " reveal" : "") + '" id="cups">' + cups + '</div><button type="button" class="gold-btn" data-act="cshuf" ' + (cp.phase === "shuffling" || cp.phase === "pick" ? "disabled" : "") + ">Shuffle</button>" + foot2('<span id="cnote">' + cp.note + "</span>", "") + "</section>";
+  }
+  function cupsShuffle() {
+    cp.phase = "shuffling"; cp.pick = -1; cp.note = "dhyan se…"; render();
+    var n = 6 + cp.wins * 3, sp = Math.max(240, 420 - cp.wins * 70), k = 0;
+    var t = setInterval(function () {
+      var a = Math.floor(Math.random() * 3), b = (a + 1 + Math.floor(Math.random() * 2)) % 3, tmp = cp.pos[a]; cp.pos[a] = cp.pos[b]; cp.pos[b] = tmp;
+      document.querySelectorAll("#cups .cup").forEach(function (el, c) { el.style.transitionDuration = sp + "ms"; el.style.left = cp.pos[c] * 35 + "%"; });
+      if (++k >= n) { clearInterval(t); setTimeout(function () { cp.phase = "pick"; cp.note = "Ab chuno ♡"; render(); }, sp); }
+    }, sp + 40);
+  }
+  function cupPick(c) {
+    if (cp.phase !== "pick") return;
+    cp.pick = c; cp.phase = "shown";
+    if (c === 0) { cp.wins++; cp.note = cp.wins >= cp.need ? "Teeno baar! ♡" : "Mil gaya! Ab thoda tez…"; render(); if (cp.wins >= cp.need) setTimeout(function () { solve("cups"); burst(); }, 900); }
+    else { cp.note = "Oops, yeh khaali tha — dil wahan tha. Phir se shuffle!"; render(); }
+  }
+  /* petals */
+  (function () {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var a = document.createElement("div"); a.className = "amb"; a.setAttribute("aria-hidden", "true"); var h = "";
+    for (var i = 0; i < 18; i++) h += '<span class="petal" style="left:' + ((i * 61) % 100) + "%;animation-duration:" + (12 + (i * 7) % 10) + "s;animation-delay:-" + ((i * 5) % 18) + "s;transform:scale(" + (0.6 + (i % 4) * 0.2) + ')"></span>';
+    a.innerHTML = h; $("#desk").insertBefore(a, $("#desk").children[1]);
+  })();
+  /* intro */
+  (function () {
+    var it = document.createElement("div"); it.className = "intro"; it.setAttribute("role", "button"); it.setAttribute("aria-label", "Open");
+    it.innerHTML = '<div><div class="big">♥</div><h2>Priji, yeh sirf tumhare liye</h2><p id="tw"></p><small>tap anywhere to open</small></div>';
+    document.body.appendChild(it);
+    var lines = ["har puzzle mein thoda sa pyaar chhupa hai…", "har tasveer mein tum ho…", "aur har dhadkan mein bhi ♡"], li = 0, ci = 0, tw = $("#tw");
+    var tt = setInterval(function () { var L = lines[li]; tw.textContent = L.slice(0, ++ci); if (ci > L.length + 18) { ci = 0; li = (li + 1) % lines.length; } }, 70);
+    it.addEventListener("click", function () { clearInterval(tt); it.classList.add("gone"); burst(); setTimeout(function () { it.remove(); }, 1100); });
+  })();
+
   /* ---------- render ---------- */
   function render() {
     var v = st.view, h = "";
@@ -773,9 +956,12 @@ img{max-width:100%}
     else if (v === "quiz") h = quizHTML();
     else if (v === "hearts") h = heartsHTML();
     else if (v === "slide") h = slideHTML();
+    else if (v === "scratch") h = scratchHTML();
+    else if (v === "balloons") h = balloonsHTML();
+    else if (v === "cups") h = cupsHTML();
     else h = finaleHTML();
     main.innerHTML = h + nextLink();
-    stopHearts(); if (v === "hearts" && !open_("hearts")) startHearts(); if (v === "slide" && !open_("slide")) paintSlide();
+    stopHearts(); if (v === "hearts" && !open_("hearts")) startHearts(); if (v === "slide" && !open_("slide")) paintSlide(); if (v === "scratch" && !open_("scratch")) { sc.done = false; startScratch(); }
     var vid = main.querySelector("video"); if (vid) vid.addEventListener("error", function () { st.edit.failed = true; $("#phone").innerHTML = mediaFail("Video"); });
     var au = main.querySelector(".voice-card audio"); if (au) au.addEventListener("error", function () { st.voice.failed = true; $("#vcard").innerHTML = mediaFail("Voice note"); });
   }
@@ -834,13 +1020,15 @@ img{max-width:100%}
     else if (v === "quiz") { qz.q = 0; qz.ok = qz.bad = -1; qz.note = ""; qz.lock = false; }
     else if (v === "hearts") hg.n = 0;
     else if (v === "slide") slInit();
+    else if (v === "balloons") blReset();
+    else if (v === "cups") { cp.wins = 0; cp.phase = "idle"; cp.pick = -1; cp.pos = [0, 1, 2]; }
     render();
   }
   function askReset() { $("#sheet").hidden = false; $("#yes").focus(); }
   $("#no").addEventListener("click", function () { $("#sheet").hidden = true; });
   $("#yes").addEventListener("click", function () {
     $("#sheet").hidden = true; saveSolved([]); st.solved = []; st.replay = {}; st.blown = [false, false, false, false, false];
-    st.msgs.round = 0; st.letter.opened = false; st.arr.key = ""; galleryDeckInit(); st.voice.step = 0; st.voice.note = "'Show me' dabao, phir wahi order tap karo"; qz.q = 0; qz.ok = qz.bad = -1; qz.note = ""; qz.lock = false; hg.n = 0; slInit();
+    st.msgs.round = 0; st.letter.opened = false; st.arr.key = ""; galleryDeckInit(); st.voice.step = 0; st.voice.note = "'Show me' dabao, phir wahi order tap karo"; qz.q = 0; qz.ok = qz.bad = -1; qz.note = ""; qz.lock = false; hg.n = 0; slInit(); blReset(); cp.wins = 0; cp.phase = "idle"; cp.pick = -1;
     renderTabs(); setView("edit");
   });
 
@@ -863,6 +1051,8 @@ img{max-width:100%}
       if (v === "quiz") { qz.q = 0; qz.ok = qz.bad = -1; qz.note = ""; qz.lock = false; }
       if (v === "hearts") hg.n = 0;
       if (v === "slide") slInit();
+      if (v === "balloons") blReset();
+      if (v === "cups") { cp.wins = 0; cp.phase = "idle"; cp.pick = -1; }
       if (v === "edit") { st.edit.msg = "dono dials ghumao, phir 'Open' dabao"; }
       renderTabs(); render();
     }
@@ -878,6 +1068,9 @@ img{max-width:100%}
     }
     else if (a === "qz") quizPick(+b.dataset.i);
     else if (a === "sl") slTap(+b.dataset.k);
+    else if (a === "bln") blTap(+b.dataset.i, b);
+    else if (a === "cshuf") cupsShuffle();
+    else if (a === "cup") cupPick(+b.dataset.i);
     else if (a === "peek") { var bd = $("#sboard"); if (bd) { bd.classList.add("peek"); setTimeout(function () { bd.classList.remove("peek"); }, 1600); } }
     else if (a === "reason") b.classList.toggle("on");
     else if (a === "flip") flip(+b.dataset.i);
